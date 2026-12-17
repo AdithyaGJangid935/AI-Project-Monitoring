@@ -1,0 +1,29 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# React dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables and passwords
+.env
+.env.*
+!.env.example
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
